@@ -33,6 +33,10 @@ curl -O https://raw.githubusercontent.com/zhilikj/modelcheck/main/modelcheck.py
 python modelcheck.py run --base-url ... --api-key ... --model gpt-4o
 ```
 
+> **发现误判或漏判？** 开 [issue](https://github.com/zhilikj/modelcheck/issues) 告诉我 ——
+> 判断错的地方比判断对的地方更值得知道。
+> **用着有用？** 一个 star 能让我知道它值得继续维护。
+
 ---
 
 ## 一次真实的判定
@@ -460,6 +464,17 @@ python modelcheck.py self-test              # 不联网的自检，验证参照�
 - **recomputed** —— `usage` 被端点自己重算
 
 测试验证的是：**同一条探针，对这四种端点给出的结论方向是否正确**。尤其是第三种情况 —— 一个不成熟的工具会在那里给出一个假结论。
+
+---
+
+## 反馈
+
+这个项目没有推广预算，也没有增长目标 —— 它能不能继续维护下去，只取决于一件事：有没有人在用。
+
+- **发现它判断错的地方** → 开 [issue](https://github.com/zhilikj/modelcheck/issues)。
+  一个声称能验真的工具，最需要被检验的是它自己；误判比漏判更值得知道。
+- **在自己的端点上跑出了结果** → 也欢迎开 issue 贴出来，让下一个人有参照。
+- **觉得它省了事** → 一个 star 就够，不用更多。
 
 ---
 
